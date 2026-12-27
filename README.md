@@ -1,6 +1,6 @@
 # Machine Learning and Quantum-Assisted Power Flow
 
-Independent research | Ryan Hutcheson | The Ohio State University
+Ryan Hutcheson | The Ohio State University
 
 ## Research overview
 
